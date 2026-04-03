@@ -22,11 +22,12 @@ Hardware: ESP32 DevKit V1, ACS712 (30A Module).
 
 Software: C++ (Arduino Framework), WiFi/HTTP Protocols.
 
-Skills: Signal processing, hardwa![s![s-e-m_3](https://github.com/user-attachments/assets/b5e5e2a0-785a-4b3a-abff-1c80d31fff64)
--e-m_2](https://github.com/user-attachments/assets/18aa59d1-5c24-4457-b962-e795d8fdf686)
-re-t![s-e-m_1](https://github.com/user-attachments/assets/da27fc81-fbd3-4ddb-aca8-219f09d8ca28)
+Skills: Signal processing, hardware-t
 o-cloud integration, and rapid prototyping.
 
 🏁 Hackathon Reflection
 I managed the full technical execution—from circuit design to cloud logic—under extreme time pressure. This project demonstrates my ability to solve multi-disciplinary 
 engineering problems.
+![s-e-m_3](https://github.com/user-attachments/assets/2632e2b7-6d04-4818-a9c8-16e2f79a9ecb)
+![s-e-m_2](https://github.com/user-attachments/assets/7f1d6ddd-ad29-447a-a4cb-1fc8fbdda737)
+![s-e-m_1](https://github.com/user-attachments/assets/c8f044cf-3306-4a1e-bc59-3268c864368f)
